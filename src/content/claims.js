@@ -5,7 +5,7 @@ export const CLAIMS = {
   hoursCoverage: "U.S. business hours (Eastern to Pacific)", // CONFIRM: shifts callers work
   contract: "Weekly or monthly billing, no long-term lock-in", // CONFIRM: minimum term / notice
   usHireRate: "$18–25/hr", // CONFIRM: comparison rate for a U.S. hire
-  ourRate: "~$5/hr", // Starter: $433/mo for 20 hrs/wk ≈ 86 hrs/mo ≈ $5/hr
+  ourRate: "$5/hr", // Starter: $433/mo for 20 hrs/wk ≈ 86 hrs/mo ≈ $5/hr
   tools: ["PropStream", "BatchLeads", "REsimpli", "GoHighLevel", "Podio", "Mojo Dialer"], // CONFIRM: tools the team works in
 };
 
