@@ -390,3 +390,6 @@ html.lenis body {
 :is(.theme-light, .theme-soft, .d2-auto > section ~ section) .text-\[\#555\] { color: #9aa2bd; }
 :is(.theme-light, .theme-soft, .d2-auto > section ~ section) :is(.border-white\/5, .border-white\/\[0\.05\], .border-white\/\[0\.06\]) { border-color: #e8ecf4; }
 :is(.theme-light, .theme-soft, .d2-auto > section ~ section) .hover\:bg-white\/\[0\.02\]:hover { background-color: #f5f8fc; }
+:is(.theme-light, .theme-soft, .d2-auto > section ~ section) .text-white\/35 { color: #2f2a6b; }
+:is(.theme-light, .theme-soft, .d2-auto > section ~ section) .hover\:text-white\/70:hover { color: #005bc4; }
+:is(.theme-light, .theme-soft, .d2-auto > section ~ section) .text-white\/60 { color: #4a5275; }

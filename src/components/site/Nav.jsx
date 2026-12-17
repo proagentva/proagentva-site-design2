@@ -7,11 +7,11 @@ import { btnOrange } from "./ui";
 import { SERVICES, US_PHONE } from "@/lib/contact";
 
 const links = [
-  { label: "How It Works", href: "/#how-it-works" },
+  { label: "Who We Serve", href: "/#who-we-serve" },
   { label: "Pricing", href: "/pricing" },
   { label: "Case Studies", href: "/case-studies" },
   { label: "About", href: "/about" },
-  { label: "FAQ", href: "/#faq" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 const linkClass =
@@ -74,7 +74,7 @@ export default function Nav() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
-        scrolled ? "border-b border-white/10 bg-[#0E1733]/80 backdrop-blur-xl" : "border-b border-transparent"
+        scrolled ? "border-b border-white/10 bg-[#0E1733]" : "border-b border-transparent"
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">

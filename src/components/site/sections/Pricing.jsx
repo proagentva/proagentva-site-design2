@@ -4,7 +4,6 @@ import ScrollReveal from "../ScrollReveal";
 import SplitReveal from "../SplitReveal";
 import MagneticButton from "../MagneticButton";
 import { wrap, btnOrange, btnGhost } from "../ui";
-import { CLAIMS } from "@/content/claims";
 
 const plans = [
   {
@@ -70,10 +69,6 @@ export default function Pricing() {
           className="mt-6 max-w-4xl font-heading text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl"
           lines={[[{ t: "Flexible Packages Built to Fit" }], [{ t: "Your Growth Stage", o: true }]]}
         />
-        <p className="mt-5 max-w-2xl text-lg text-[#C6CEE6]">
-          A 20 hr/week caller on Starter works out to about <strong className="font-semibold text-white">{CLAIMS.ourRate}</strong>, compared with{" "}
-          {CLAIMS.usHireRate} for a U.S. hire before payroll taxes and benefits.
-        </p>
 
         <div className="mt-16 grid items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-5">
           {plans.map((p, i) => (

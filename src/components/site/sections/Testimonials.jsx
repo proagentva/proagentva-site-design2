@@ -4,7 +4,6 @@ import SectionLabel from "../SectionLabel";
 import ScrollReveal from "../ScrollReveal";
 import SplitReveal from "../SplitReveal";
 import GlowCard from "../GlowCard";
-import Parallax from "../Parallax";
 import { wrap } from "../ui";
 
 const videoTestimonials = [
@@ -100,24 +99,6 @@ function VideoTestimonial({ t, delay }) {
 export default function Testimonials() {
   return (
     <section id="testimonials" className="relative overflow-hidden py-28 sm:py-36">
-      <Parallax speed={0.14} className="pointer-events-none absolute inset-0">
-        <div
-          className="absolute left-1/2 top-[-12%] h-[420px] w-[820px] -translate-x-1/2 rounded-full opacity-70"
-          style={{ background: "radial-gradient(closest-side, rgba(255,106,0,0.16), transparent)" }}
-        />
-        <div
-          className="absolute bottom-[-18%] right-[-6%] h-[360px] w-[640px] rounded-full opacity-60"
-          style={{ background: "radial-gradient(closest-side, rgba(255,138,61,0.12), transparent)" }}
-        />
-      </Parallax>
-      <Parallax speed={-0.08} className="pointer-events-none absolute inset-0">
-        <span className="absolute left-[-2%] top-[8%] select-none font-heading text-[28vw] font-bold leading-none text-white/[0.025] sm:text-[22vw]">
-          "
-        </span>
-        <span className="absolute right-[-1%] bottom-[4%] select-none font-heading text-[28vw] font-bold leading-none text-white/[0.025] sm:text-[22vw]">
-          "
-        </span>
-      </Parallax>
 
       <div className={`${wrap} relative`}>
         <ScrollReveal>

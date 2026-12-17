@@ -10,10 +10,9 @@ import {
   SelectContent,
   SelectItem,
 } from "@/components/ui/select";
-import SectionLabel from "../SectionLabel";
 import ScrollReveal from "../ScrollReveal";
-import SplitReveal from "../SplitReveal";
-import CalendlyEmbed from "../CalendlyEmbed";
+import Flag from "../Flag";
+import { PHONES, EMAIL } from "@/lib/contact";
 import MagneticButton from "../MagneticButton";
 import { wrap, btnOrange } from "../ui";
 import { trackConversion } from "@/lib/analytics";
@@ -57,45 +56,49 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="relative py-28 sm:py-36">
+    <section id="contact" className="theme-soft relative py-24 sm:py-28">
       <div
         className="pointer-events-none absolute inset-0"
         style={{ background: "radial-gradient(60% 50% at 80% 20%, rgba(255,106,0,0.10), transparent 70%)" }}
       />
       <div className={`${wrap} relative`}>
-        <ScrollReveal>
-          <SectionLabel>Contact</SectionLabel>
-        </ScrollReveal>
-        <SplitReveal
-          as="h2"
-          className="mt-6 max-w-4xl font-heading text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl"
-          lines={[[{ t: "Book Your " }, { t: "Discovery Call", o: true }]]}
-        />
-
-        <div className="mt-16 grid gap-8 lg:grid-cols-2">
-          <ScrollReveal>
-            <div className="flex h-full flex-col justify-between rounded-3xl border border-white/10 bg-[#15214A] p-10 sm:p-12">
-              <div>
-                <p className="font-heading text-2xl font-semibold text-white sm:text-3xl">
-                  A focused 30 minutes to map your growth.
-                </p>
-                <p className="mt-5 text-base leading-relaxed text-[#C6CEE6]">
-                  Pick a time that works for you. We'll walk through your market, current pipeline, and the
-                  right mix of cold calling, data, marketing, and automation for your business.
-                </p>
-              </div>
-              <figure className="mt-10 rounded-2xl border-l-2 border-[#FF6A00] bg-white/[0.03] p-6">
-                <blockquote className="font-heading text-lg font-medium leading-snug text-white">
-                  “Speed finds leads. Strategy finds deals. Consistency builds businesses.”
-                </blockquote>
-                <figcaption className="mt-3 text-sm text-[#C6CEE6]">— Pro Agent VA Services</figcaption>
-              </figure>
-            </div>
-          </ScrollReveal>
-
-          <ScrollReveal delay={0.1}>
-            <CalendlyEmbed />
-          </ScrollReveal>
+        {/* Design 5: contact block from Design 3 — one navy card with every way to reach us. */}
+        <div className="grid items-center gap-10 rounded-3xl bg-[#0E1733] p-8 sm:p-12 lg:grid-cols-[1.4fr_1fr]">
+          <div>
+            <h2 className="font-heading text-3xl font-bold leading-tight tracking-tight text-[#FFFFFF] sm:text-5xl">
+              Book your discovery call.
+            </h2>
+            <p className="mt-4 max-w-xl text-lg leading-relaxed text-[#C5CAE3]">
+              A focused 30 minutes to map your growth. We'll walk through your market, current pipeline, and the right mix of
+              cold calling, data, marketing, and automation for your business.
+            </p>
+          </div>
+          <div className="grid gap-3">
+            <a
+              href="https://calendly.com/proagentva/30min"
+              className="flex items-center justify-between rounded-lg bg-[#FF6A00] px-5 py-4 font-semibold text-[#FFFFFF] transition-colors hover:bg-[#E25D00]"
+            >
+              Book a discovery call <span className="hidden text-sm font-normal text-[#FFE7D6] sm:inline">30 minutes</span>
+            </a>
+            {PHONES.map((p) => (
+              <a
+                key={p.tel}
+                href={`tel:${p.tel}`}
+                className="flex items-center justify-between rounded-lg bg-[#1C2860] px-5 py-4 font-semibold text-[#FFFFFF] transition-colors hover:bg-[#25336F]"
+              >
+                <span className="inline-flex items-center gap-2.5">
+                  <Flag country={p.country} /> {p.label}
+                </span>
+                <span className="text-sm font-normal text-[#C5CAE3]">{p.display}</span>
+              </a>
+            ))}
+            <a
+              href={`mailto:${EMAIL}`}
+              className="flex items-center justify-between rounded-lg bg-[#1C2860] px-5 py-4 font-semibold text-[#FFFFFF] transition-colors hover:bg-[#25336F]"
+            >
+              Email <span className="text-sm font-normal text-[#C5CAE3]">{EMAIL}</span>
+            </a>
+          </div>
         </div>
 
         <ScrollReveal delay={0.1}>

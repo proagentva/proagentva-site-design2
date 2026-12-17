@@ -4,12 +4,11 @@ import { PhoneCall, Map, Rocket, TrendingUp, ArrowRight } from "lucide-react";
 import SectionLabel from "../SectionLabel";
 import SplitReveal from "../SplitReveal";
 import { wrap } from "../ui";
-import { CLAIMS } from "@/content/claims";
 
 const steps = [
   { num: "01", icon: PhoneCall, title: "Discovery Call", body: "We learn your market, goals, and current pipeline gaps." },
   { num: "02", icon: Map, title: "Custom Plan", body: "We map the right mix of services to your business." },
-  { num: "03", icon: Rocket, title: "Launch", body: `Your dedicated callers go live within ${CLAIMS.timeToLive}.` },
+  { num: "03", icon: Rocket, title: "Launch", body: "Your dedicated team goes live on outreach, data, and marketing." },
   { num: "04", icon: TrendingUp, title: "Grow Together", body: "Ongoing optimization as your pipeline scales." },
 ];
 

@@ -6,8 +6,7 @@ import { PHONES, EMAIL, ADDRESS, SERVICES } from "@/lib/contact";
 
 const quickLinks = [
   { label: "Services", href: "/#services" },
-  { label: "How It Works", href: "/#how-it-works" },
-  { label: "FAQ", href: "/#faq" },
+  { label: "Who We Serve", href: "/#who-we-serve" },
   { label: "Pricing", href: "/pricing" },
   { label: "About", href: "/about" },
   { label: "Case Studies", href: "/case-studies" },
